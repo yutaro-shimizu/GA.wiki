@@ -1,1 +1,1 @@
-Welcome to the GA 
+Welcome to the GA Wiki
